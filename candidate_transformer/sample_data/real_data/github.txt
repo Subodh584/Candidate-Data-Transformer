@@ -1,0 +1,6 @@
+# GitHub profiles to ingest — one per line (URL or bare username)
+https://github.com/Subodh584
+https://github.com/vipin-Kumar44
+https://github.com/AbhinandanRoy7
+danielcooper-dev
+https://github.com/this-user-does-not-exist-xyz999

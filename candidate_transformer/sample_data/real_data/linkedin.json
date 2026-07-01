@@ -1,0 +1,151 @@
+[
+  {
+    "profile_id": "LI-subodh",
+    "name": "Subodh Kumar",
+    "headline": "Software Developer Intern @ EightFoldAI | AI & Full-Stack",
+    "url": "linkedin.com/in/subodh-kumar",
+    "location": {
+      "city": "Madras",
+      "country": "India"
+    },
+    "experience": [
+      {
+        "company": "EightFold AI",
+        "title": "Software Developer Intern",
+        "start_date": "May 2025",
+        "end_date": "Present",
+        "description": "Built backend APIs and LLM workflows."
+      },
+      {
+        "company": "Freelance",
+        "title": "React Developer",
+        "start_date": "Jan'24",
+        "end_date": "Apr 2025",
+        "description": ""
+      }
+    ],
+    "education": [
+      {
+        "institution": "SRM Institute of Science & Technology",
+        "degree": "B.Tech",
+        "field_of_study": "CSE (AI & ML)",
+        "end_date": "2026"
+      }
+    ]
+  },
+  {
+    "profile_id": "LI-vipin",
+    "name": "Vipin R. Kumar",
+    "headline": "Software Engineer @ TCS | Java | SpringBoot",
+    "url": "linkedin.com/in/vipin-r-kumar",
+    "location": {
+      "city": "Bangalore",
+      "country": "INDIA"
+    },
+    "experience": [
+      {
+        "company": "TCS",
+        "title": "SDE",
+        "start_date": "07/2024",
+        "end_date": "Current",
+        "description": "Backend APIs in Java & PostgreSQL."
+      },
+      {
+        "company": "SRM IST",
+        "title": "Student Developer",
+        "start_date": "2022-08",
+        "end_date": "Jun'24",
+        "description": ""
+      }
+    ],
+    "education": [
+      {
+        "institution": "SRM IST",
+        "degree": "B.Tech",
+        "field_of_study": "Computer Science",
+        "end_date": "2025"
+      }
+    ]
+  },
+  {
+    "profile_id": "LI-priya",
+    "name": "Priya Nair",
+    "headline": "UX Designer \u2022 Figma \u2022 Adobe XD",
+    "url": "linkedin.com/in/priya-nair",
+    "location": {
+      "city": "Kochi",
+      "country": "India"
+    },
+    "experience": [
+      {
+        "company": "Self Employed",
+        "title": "UX Designer",
+        "start_date": "Jan 2024",
+        "end_date": "Present",
+        "description": "Designed dashboards and mobile apps."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Creative Design Academy",
+        "degree": "Bachelor of Design",
+        "field_of_study": "UX Design",
+        "end_date": "2023"
+      }
+    ]
+  },
+  {
+    "profile_id": "LI-michael",
+    "name": "Michael Torres",
+    "headline": "Cloud Architect | AWS | Kubernetes",
+    "url": "linkedin.com/in/michael-torres",
+    "location": {
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    "experience": [
+      {
+        "company": "CloudSphere",
+        "title": "Cloud Architect",
+        "start_date": "2022-05",
+        "end_date": "Present",
+        "description": "Designed scalable cloud platforms."
+      }
+    ],
+    "education": [
+      {
+        "institution": "University of Toronto",
+        "degree": "B.Sc.",
+        "field_of_study": "Computer Science",
+        "end_date": "2019"
+      }
+    ]
+  },
+  {
+    "profile_id": "LI-ananya",
+    "name": "Ananya Rao",
+    "headline": "Machine Learning Engineer | NLP | CV",
+    "url": "linkedin.com/in/ananya-rao",
+    "location": {
+      "city": "Bengaluru",
+      "country": "India"
+    },
+    "experience": [
+      {
+        "company": "VisionMind AI",
+        "title": "Machine Learning Engineer",
+        "start_date": "2023-09",
+        "end_date": "Present",
+        "description": "Built transformer models and vector search."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Indian Institute of Technology",
+        "degree": "M.Tech",
+        "field_of_study": "Artificial Intelligence",
+        "end_date": "2023"
+      }
+    ]
+  }
+]

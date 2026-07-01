@@ -1,0 +1,10 @@
+phonenumbers
+python-dateutil
+pdfplumber
+python-docx
+pycountry
+requests
+mistralai>=1.0,<2
+pydantic
+python-dotenv
+streamlit

@@ -1,0 +1,12 @@
+{
+  "fields": [
+    { "path": "name",             "from": "full_name",       "type": "string", "required": true },
+    { "path": "headline",         "type": "string" },
+    { "path": "years_experience", "type": "number" },
+    { "path": "location",         "from": "location.city",   "type": "string" },
+    { "path": "skills",           "from": "skills[].name",   "type": "string[]", "normalize": "canonical" }
+  ],
+  "include_confidence": true,
+  "include_provenance": false,
+  "on_missing": "null"
+}

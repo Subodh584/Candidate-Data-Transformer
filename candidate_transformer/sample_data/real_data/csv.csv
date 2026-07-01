@@ -1,0 +1,9 @@
+name,email,phone,current_company,title,notes
+Subodh Kumar,subodh.kumar@srmist.edu.in,+91 98765 43210,EightFoldAI,Software Developer Intern,best case — all 5 sources
+Vipin Kumar,vp5972@srmist.edu.in,9256868234,TCS,SDE,
+Rahul Sharma,rahul.sharma@corp.com,+91 91111 22222,Infosys,Backend Engineer,twin #1
+Meera Iyer,,+91 90000 11111,Wipro,QA Engineer,fallback case
+Karan Mehta,karan.mehta@example.com,9888877766,Zomato,Frontend Developer,dash-garbage skills test
+,,,,,fully blank → skipped
+,,044-2345-6789,Ghost Analytics,Analyst,no name+email → skipped
+Tarun Gill,tarun[at]example.com,not-a-phone,Paytm,Data Engineer,"invalid email+phone dropped, kept by name"

@@ -1,0 +1,97 @@
+[
+  {
+    "applicant_id": "ATS-1",
+    "applicant_full_name": "Subodh Kumar",
+    "contact_email": "subodh.kumar@srmist.edu.in",
+    "mobile_no": "9876543210",
+    "employer": "Eightfold AI",
+    "role_title": "Software Developer Intern.",
+    "city_name": "Chennai",
+    "nation": "India",
+    "skill_tags": [
+      "Python",
+      "Java",
+      "React",
+      "Django",
+      "PostgreSQL",
+      "LLMs"
+    ]
+  },
+  {
+    "applicant_id": "ATS-2",
+    "applicant_full_name": "Vipin Kumar",
+    "contact_email": "vp5972@srmist.edu.in",
+    "mobile_no": "+91 9256868234",
+    "employer": "Tata Consultancy Services",
+    "role_title": "Software Engineer",
+    "city_name": "Bengaluru",
+    "nation": "India",
+    "skill_tags": "java, spring boot; sql, git, aws"
+  },
+  {
+    "applicant_id": "ATS-3",
+    "applicant_full_name": "Rahul Sharma",
+    "contact_email": "rahul.s@gmail.com",
+    "mobile_no": "+91 93333 44444",
+    "employer": "Wipro",
+    "role_title": "Full Stack Developer",
+    "city_name": "Pune",
+    "nation": "INDIA",
+    "skill_tags": [
+      "reactjs",
+      "node",
+      "mongodb"
+    ]
+  },
+  {
+    "applicant_id": "ATS-4",
+    "applicant_full_name": "Ananya Rao",
+    "contact_email": "ananya.rao@visionmind.ai",
+    "mobile_no": "+91 95555 66666",
+    "employer": "VisionMind AI",
+    "role_title": "ML Engineer",
+    "city_name": "Bengaluru",
+    "nation": "India",
+    "skill_tags": [
+      "py",
+      "tensorflow",
+      "nlp"
+    ]
+  },
+  {
+    "applicant_id": "ATS-5",
+    "applicant_full_name": "Roaunak Patwa",
+    "contact_email": "roaunak@gmail.com",
+    "mobile_no": "+91 96666 77777",
+    "employer": "Infosys Ltd.",
+    "role_title": "Software Engineer",
+    "city_name": "Pune",
+    "nation": "India",
+    "skill_tags": [
+      "java",
+      "spring boot",
+      "docker"
+    ]
+  },
+  null,
+  "this is not an object",
+  {
+    "applicant_id": "ATS-8",
+    "employer": "Phantom Corp"
+  },
+  {
+    "applicant_id": "ATS-9",
+    "applicant_full_name": "Nisha Verma",
+    "contact_email": "bademail",
+    "mobile_no": "+91 97777 88888",
+    "employer": "Google",
+    "role_title": "SWE",
+    "city_name": "Hyderabad",
+    "nation": "Atlantis",
+    "skill_tags": [
+      "golang",
+      "k8s",
+      "gcp"
+    ]
+  }
+]

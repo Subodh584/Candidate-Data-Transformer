@@ -1,0 +1,31 @@
+# --- secrets (NEVER commit) ---
+.env
+**/.env
+.streamlit/secrets.toml
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# --- virtual envs ---
+venv/
+.venv/
+env/
+eightfoldvenv/
+
+# --- generated run outputs (transient) ---
+out.json
+out_*.json
+profiles.json
+real_profiles.json
+custom_out.json
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
